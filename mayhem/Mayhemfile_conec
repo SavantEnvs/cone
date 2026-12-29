@@ -1,0 +1,10 @@
+project: savantenvs/cone
+target: conec
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/conec/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/conec cone @@
+    afl: true
+    timeout: 30
+    filepath: input.cone
